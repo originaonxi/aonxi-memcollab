@@ -28,8 +28,8 @@ from .trajectory import Trajectory
 
 logger = logging.getLogger("aonxi.memcollab.store")
 
-AIRTABLE_API_KEY = os.getenv("AIRTABLE_API_KEY", "")
-AIRTABLE_BASE_ID = os.getenv("AIRTABLE_BASE_ID", "")
+AIRTABLE_API_KEY = os.getenv("MEMCOLLAB_AIRTABLE_API_KEY", "") or os.getenv("AIRTABLE_API_KEY", "")
+AIRTABLE_BASE_ID = os.getenv("MEMCOLLAB_AIRTABLE_BASE_ID", "") or os.getenv("AIRTABLE_BASE_ID", "")
 TRAJ_TABLE = "Trajectories"
 MEM_TABLE  = "Shared_Memory"
 
